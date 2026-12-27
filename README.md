@@ -24,10 +24,14 @@ Nama tamu bisa diganti lewat parameter URL, contoh:
 
 - Tampilan undangan, foto, musik, hitung mundur, dan nama tamu `?to=`
   berfungsi penuh secara statis.
-- Fitur yang butuh server asal (kirim RSVP/ucapan/komentar ke database
-  wekita.co) tidak ikut ter-backup; formulirnya masih menunjuk ke
-  `wekita.co/wp-admin/admin-ajax.php`, jadi hanya berfungsi selama
-  layanan asal hidup. Ucapan yang sudah tampil di halaman ikut tersimpan
-  apa adanya di `index.html`.
+- 17 ucapan lama dibekukan apa adanya di `index.html` sebagai
+  kenang-kenangan. Tanggal posting aslinya tersimpan pada tiap ucapan,
+  dan label seperti "6 bulan, 3 minggu lalu" dihitung ulang di browser
+  setiap halaman dibuka, jadi umurnya terus bertambah dengan benar
+  walaupun server wekita.co sudah mati. Ucapan baru sesudah backup ini
+  memang tidak dikejar/ditambahkan.
+- Formulir kirim RSVP/ucapan masih menunjuk ke server wekita.co dan
+  hanya berfungsi selama layanan asal hidup; itu bukan bagian dari
+  arsip kenang-kenangan statis ini.
 - Tautan eksternal (Google Maps lokasi, WhatsApp) tetap menunjuk keluar
   seperti aslinya.
