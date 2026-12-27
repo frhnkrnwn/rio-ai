@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'Elsie Swash Caps';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../../fonts.gstatic.com/s/elsieswashcaps/v25/845DNN8xGZyVX5MVo_upKf7KnjK0Te3fLA.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elsie Swash Caps';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(../../fonts.gstatic.com/s/elsieswashcaps/v25/845ENN8xGZyVX5MVo_upKf7KnjK0RW74PGqNSg.ttf) format('truetype');
+}
